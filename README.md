@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=40&color=FF4DD8&center=true&vCenter=true&width=700&lines=Maria+Clara+Reginato" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=40&color=C8A2C8&center=true&vCenter=true&width=700&lines=Maria+Clara+Reginato"/>
 </p>
 <br>
 
@@ -18,14 +18,11 @@ Always exploring new technologies and creative solutions.
 Cultivating creativity through swimming, the arts in general, and Formula 1 — hobbies that bring balance, focus, and a keen eye for innovative solutions.</p>
 
 ##
-<br>
 
 <div align="center">
   <img src="assets/gif_readme.gif" width="600">
 </div>
 <br>
-
-
 
 <div align="center">
   <img alt="Js" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
@@ -39,39 +36,7 @@ Cultivating creativity through swimming, the arts in general, and Formula 1 — 
   <img alt="Tailwind" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg">
 </div>
 
-
 ##
-<div align="center">
- <h3>Contatos • Contacts</h3>
-  <br>
- 
-
-  <a href="mailto:mariaclarareginato8@gmail.com">
-    <img 
-      src="https://img.shields.io/badge/Email-mariaclarareginato8@gmail.com-6A0DAD?style=for-the-badge&logoColor=white"
-    />
-  </a>
-
-  <br>
-
-  <a href="https://www.linkedin.com/in/maria-clara-reginato-b44b63339/">
-    <img 
-      src="https://img.shields.io/badge/LinkedIn-Maria%20Clara%20Reginato-6A0DAD?style=for-the-badge&logoColor=white"
-    />
-  </a>
-
-  <br>
-
-  <a href="https://portfolio-mariaclarareginato.vercel.app/">
-    <img 
-      src="https://img.shields.io/badge/Portfólio-Projetos%20Maria.C-6A0DAD?style=for-the-badge&logoColor=white"
-    />
-  </a>
-</div>
-
-
-##
-
 
 <picture align="center">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariaclarareginato/mariaclarareginato/output/github-contribution-grid-snake-dark.svg">
