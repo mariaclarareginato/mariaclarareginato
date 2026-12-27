@@ -3,13 +3,11 @@
 </p>
 <br>
 
-
 <strong>Técnica em Desenvolvimento de Sistemas pelo SENAI, com foco em Frontend </strong> 
 <p> Criadora de interfaces intuitivas, interativas, acessíveis e atraentes. 
 Sempre explorando novas tecnologias e soluções criativas. Cultivando criatividade através da natação, das artes em geral e da Fórmula 1 — hobbies que trazem equilíbrio, foco e um olhar sensível para soluções inovadoras.</p>
 
 <br>
-
 
 <strong>Systems Development Technician by SENAI, focused on Frontend</strong> 
 
@@ -17,13 +15,14 @@ Sempre explorando novas tecnologias e soluções criativas. Cultivando criativid
 Always exploring new technologies and creative solutions.
 Cultivating creativity through swimming, the arts in general, and Formula 1 — hobbies that bring balance, focus, and a keen eye for innovative solutions.</p>
 
-##
+<br>
 
 <div align="center">
   <img src="assets/gif_readme.gif" width="600">
 </div>
-<br>
 
+##
+<br>
 <div align="center">
   <img alt="Js" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
   <img alt="React" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
